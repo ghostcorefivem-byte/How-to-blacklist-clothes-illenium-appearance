@@ -18,25 +18,42 @@ Go to:
 illenium-appearance/shared/blacklist.lua
 🧱 Basic Structure
 Config.Blacklist = {
+
     male = {
+    
         hair = {},
+        
         components = {
+        
             masks = {},
+            
             upperBody = {},
+            
             lowerBody = {},
+            
             bags = {},
+            
             shoes = {},
+            
             scarfAndChains = {},
+            
             shirts = {},
+            
             bodyArmor = {},
+            
             decals = {},
+            
             jackets = {}
         },
         props = {
             hats = {},
+            
             glasses = {},
+            
             ear = {},
+            
             watches = {},
+            
             bracelets = {}
         }
     },
@@ -50,7 +67,9 @@ You add entries like this:
 
 scarfAndChains = {
     { drawables = {1} },
+    
     { drawables = {6} },
+    
     { drawables = {20} }
 }
 
@@ -59,11 +78,14 @@ scarfAndChains = {
 **🧠 Real Example (Props)**
 ear = {
     { drawables = {17} },
+    
     { drawables = {2} },
 }
 watches = {
     { drawables = {2} },
+    
     { drawables = {4} },
+    
     { drawables = {12} },
 }
 **⚠️ Important (People Mess This Up)**
