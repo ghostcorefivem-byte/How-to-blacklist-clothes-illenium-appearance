@@ -17,6 +17,8 @@ Go to:
 
 illenium-appearance/shared/blacklist.lua
 🧱 Basic Structure
+
+
 Config.Blacklist = {
 
     male = {
